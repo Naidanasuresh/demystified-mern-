@@ -1,0 +1,13 @@
+p {
+    display: none;
+    font-weight: bold;
+    color: red;
+}
+
+p.show {
+    display: block;
+}
+
+.counter {
+    margin-top: 5px;
+}

@@ -1,0 +1,16 @@
+.ulitems li{
+    display: none;
+}
+
+.ulitems li.show{
+    display:list-item;
+}
+
+
+p{
+    display: none;
+    font-weight: bold;
+}
+p.showed{
+    display:block;
+}

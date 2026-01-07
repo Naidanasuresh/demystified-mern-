@@ -1,0 +1,141 @@
+<!-- 1. Student details
+
+        i. Roll Number 
+        ii. Name
+        iii. email
+        iv.Phone Number
+        v. Department
+        vi.Address
+        vii Age
+  -->
+
+
+  <!-- Dom
+
+     i. elements id access
+
+     ii.take empty object and add data dynamically
+     iii. store that object in array
+     
+     iv. console
+
+     iv.take search input form 
+
+     v. only matched rollnumber data show
+  -->
+
+
+
+
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student-Form</title>
+    <script  defer src="./app.js"></script>
+    <link rel="stylesheet" href="./style.css">
+
+
+  </head>
+  <body>
+    <center >
+            <div>
+                <h1> Student Registration Form</h1>
+            </div>
+            <label for="rollnumber">RollNumber:</label>
+            <input type="number" id="rollnumber" placeholder="Enter your RollNumber..."/><br>
+            
+            <label for="username">Username:</label> 
+            <input  type="text" id="username" placeholder="Enter your Name"/><br>
+            
+    
+            <label for="age">Age:</label>
+            <input type="number" id="age" placeholder="Enter your age"/><br>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Enter your Emailid"/><br>
+            
+            <label for="phonenumber">PhoneNumber:</label>
+            <input type="number" id="phonenumber" placeholder="Enter your Phone Number"/><br>
+            
+
+            <label for="Address"></label>
+                <Address>Address:</Address>
+            
+
+            <label for="doorno">Door No:</label>
+            <input type="number" id="doorno" placeholder="DoorNo..."><br>
+
+            
+            <label for="street">Street:</label>
+            <input type="text" id="street" placeholder="Street..."><br>
+
+           
+
+            <label for="village">Village:</label>
+            <input type="text" id="village" placeholder="village..."><br>
+
+           
+            <label for="mandel">Mandel:</label>
+            <input type="text" id="mandel" placeholder="Mandel..."><br>
+
+            
+            <label for="district">District:</label>
+                <input type="text" id="district" placeholder="district..."><br>
+
+            
+            <label for="State">State:</label>
+                <input type="text" id="State" placeholder="State..."><br>
+
+            
+            <label for="country">Country:</label>
+                <input type="text" id="country" placeholder="Country..."><br>
+
+            
+            <label for="pincode">Pin code:</label>
+                <input type="text" id="pincode" placeholder="Pincode..."><br>
+
+           
+        
+    
+            <label for="dept">Select Branch:</label>
+                <select name="branch" id="dept">
+                    <option value="EEE">EEE</option>
+                    <option value="CSE">CSE</option>
+                    <option value="ECE">ECE</option>
+                    <option value="MEC">MEC</option>
+                    <option value="CSGD">CSGD</option>
+                </select>
+            
+            <br>
+            <br>
+            <br>
+
+            <button type="submit" id="submitbtn">Submit</button>
+            
+        
+
+            <br>
+            <br>
+           
+
+                <div>
+                    <h1>Search Student Details</h1>
+                    <button type="submit" id="searchbtn">Search...</button>
+            
+        
+                <label for="search"></label>
+                <input type="search" id="search" placeholder="Serach...">
+                </div>
+            
+
+            
+            
+            <div id="resultbox">Results</div>
+      
+    </center>
+
+    
+  </body>
+  </html>

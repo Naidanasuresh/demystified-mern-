@@ -1,0 +1,19 @@
+/* Default state: all content closed */
+.accordion-container p {
+    display: none;
+    margin: 0;
+    padding: 10px;
+}
+
+/* Active state: only one content open */
+.accordion-container p.active {
+    display: block;
+}
+
+/* Optional: header styling (not required, but helpful) */
+.accordion-container .header {
+    cursor: pointer;
+    padding: 20px;
+    background-color: #eee;
+    border-bottom: 1px solid #ccc;
+}
